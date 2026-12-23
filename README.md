@@ -1,6 +1,6 @@
 # Nikos Korres — HI-OS Architecture
 
-Systems architect and educational engineer building **fail-closed cryptographic approval gates** and **process-integrity middleware** for AI agents, n8n workflows, and high-stakes operational pipelines.
+Systems architect and educational engineer behind **[the [able] way](https://the-able-way.replit.app/the-able-way/)** (*A structure for thinking, making, learning & living*), building **fail-closed cryptographic approval gates** and **process-integrity middleware** for AI agents, n8n workflows, and high-stakes operational pipelines.
 
 ---
 
@@ -23,7 +23,8 @@ Verify cryptographic payload binding, 1-byte tamper rejection (`409 HOLD`), fail
 
 ---
 
-## Connect & Pilot Requests
+## Connect, Research & Pilot Requests
 
 - **Request a 30-Day Staging Pilot:** [Open a structured Pilot Request Issue](https://github.com/nkorres78-bit/hios-gate-reference-adapter/issues/new?template=b2b-pilot-request.yml)
-- **Project Website:** https://the-able-way.replit.app/the-able-way/
+- **Project Website (the [able] way):** https://the-able-way.replit.app/the-able-way/ · [Enterprise & DPIP](https://the-able-way.replit.app/the-able-way/#enterprise-dpip) · [Research](https://the-able-way.replit.app/the-able-way/#research)
+- **Zenodo Core Documentation DOI:** https://doi.org/10.5281/zenodo.19036473

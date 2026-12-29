@@ -27,4 +27,4 @@ Verify cryptographic payload binding, 1-byte tamper rejection (`409 HOLD`), fail
 
 - **Request a 30-Day Staging Pilot:** [Open a structured Pilot Request Issue](https://github.com/nkorres78-bit/hios-gate-reference-adapter/issues/new?template=b2b-pilot-request.yml)
 - **Project Website (the [able] way):** https://the-able-way.replit.app/the-able-way/ · [Enterprise & DPIP](https://the-able-way.replit.app/the-able-way/#enterprise-dpip) · [Research](https://the-able-way.replit.app/the-able-way/#research)
-- **Zenodo Core Documentation DOI:** https://doi.org/10.5281/zenodo.19036473
+- **Zenodo Core Documentation DOI:** https://doi.org/10.5281/zenodo.20241309
